@@ -1,0 +1,29 @@
+$espresso:     #2b1810;
+$latte:        #8c6239;
+$trigo-oro:    #d4a373;
+
+.categories-section {
+  .categories-grid {
+    .category-btn {
+      border: 2px solid $latte;
+      color: $latte;
+
+      &:hover {
+        background: $latte;
+        color: white;
+        box-shadow: 0 4px 12px rgba($latte, 0.3);
+      }
+
+      &.active {
+        background: $trigo-oro;
+        border-color: $trigo-oro;
+        color: white;
+        box-shadow: 0 4px 15px rgba($trigo-oro, 0.4);
+      }
+    }
+  }
+}
+
+.search-input-wrapper .input-group {
+  box-shadow: 0 4px 15px rgba($espresso, 0.08);
+}

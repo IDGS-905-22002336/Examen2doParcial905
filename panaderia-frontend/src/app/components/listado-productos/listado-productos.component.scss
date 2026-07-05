@@ -1,0 +1,45 @@
+$espresso:     #2b1810;
+$latte:        #8c6239;
+$trigo-oro:    #d4a373;
+
+.product-card {
+
+  &:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 15px 35px rgba($espresso, 0.12);
+    border-color: rgba($trigo-oro, 0.4);
+  }
+
+  &.btn-light:hover {
+    color: $latte;
+  }
+
+  .card-body {
+    .price-section {
+      .price {
+        color: $latte;
+      }
+
+      .actions-section .btn {
+        &.btn-outline-primary {
+          color: $espresso;
+          border-color: $espresso;
+
+          &:hover {
+            background-color: $espresso;
+            border-color: $espresso;
+            color: white;
+          }
+        }
+
+        &.btn-outline-danger {
+          &:hover {
+            background-color: #a83250;
+            border-color: #a83250;
+            color: white;
+          }
+        }
+      }
+    }
+  }
+}
